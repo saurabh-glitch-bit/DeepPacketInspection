@@ -8,6 +8,6 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /app
 COPY . .
 
-RUN make
+RUN make clean && make
 
 CMD ["./benchmark", "--synthetic", "20000", "60"]
